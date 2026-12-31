@@ -1,44 +1,177 @@
-![Zeynel Eren Kınalı — Autonomous Systems, UAV Software and Robotics](assets/flight-deck.png)
+"<div align="center">
 
-I'm **Zeynel**, a Computer Engineering student building software for fixed-wing UAVs, multirotors and mobile robots. I work on how an aircraft chooses its next waypoint, interprets its camera feed and responds when mission conditions change.
+# Zeynel Eren Kınalı
 
-I test flight software in **Gazebo** and **software-in-the-loop (SITL)** before taking it to hardware. My main interests are cooperative UAVs, search and rescue, and defense robotics.
+### Autonomous Systems • UAV Software
 
-## Flight log
+Computer Engineering Student focused on mission-oriented autonomous systems and UAV software.
 
-### Search and rescue · Fixed-wing UAV + multirotor
+</div>
 
-How can two aircraft share a search when one is better at covering ground and the other can hover?
+---
 
-The fixed-wing UAV flies a spiral search pattern. When the onboard YOLO detector spots a person, the system passes GPS coordinates to the multirotor. The multirotor handles payload delivery and supports audio communication with people on the ground.
+## About Me
 
-**My focus** · Search patterns, visual detection and coordination between aircraft
+I develop mission-oriented autonomous systems with a focus on UAV autonomy, robotics, perception, and simulation-driven development.
 
-### TEKNOFEST · Autonomous fixed-wing UAV
+My current work includes:
 
-I worked on the software that connects live telemetry, route planning and visual tracking. The planner turns a geographic mission boundary and circular no-fly zones into a grid, searches it with A\* and converts the route into GPS waypoints.
+- Autonomous UAV mission systems
+- ROS2-based robotics architectures
+- AI-powered perception pipelines
+- Navigation and mission planning
+- Multi-agent UAV concepts
+- Simulation environments for autonomous operations
 
-One detail I test is what happens when a restriction disappears. The planner rebuilds the grid from the original mission boundary so it can use routes that have reopened.
+I actively develop and test systems both in simulation environments (ROS2, Gazebo, SITL) and on real hardware platforms.
 
-**My focus** · Mission logic, path planning, YOLO tracking and flight testing
+---
 
-### Erasmus+ · Mobile robotics in Portugal
+## Current Interests
 
-During my robotics internship, I used LiDAR and SLAM to map the environment, ROS `move_base` to plan routes and PID control to drive the motors.
+- Mission Autonomy
+- UAV Navigation & Guidance
+- AI-Based Perception Systems
+- Multi-Agent Autonomous Systems
+- Defense Robotics
+- Autonomous Search & Rescue Systems
+- Simulation-Driven Robotics Development
 
-**🏆 1st place in the final competition**
+---
 
-## Engineering toolkit
+## Core Expertise
 
-| Where I use it | Tools |
-| --- | --- |
-| Flight software and simulation | ArduPilot, PX4, Gazebo, SITL |
-| Robotics and perception | ROS, ROS 2, OpenCV, YOLO |
-| Software development | Python, C++, Linux, Git |
-| Onboard computing and hardware | NVIDIA Jetson, Raspberry Pi, Arduino |
+- Autonomous UAV Systems
+- Path Planning & Navigation
+- AI-Based Perception
+- Sensor Fusion
+- Low-Level Control Systems
+- Embedded AI & Edge Computing
+- Mission-Level Autonomy
+- Simulation & System Integration
 
-## What I'm exploring
+---
 
-- How should two UAVs coordinate when their communication link becomes intermittent?
-- Which simulation tests best predict how a navigation system will behave in flight?
-- How can a mission planner account for uncertainty in visual detections?
+## Tech Stack
+
+### Robotics & Autonomy
+
+![ROS2](https://img.shields.io/badge/ROS2-22314E?logo=ros&logoColor=white)
+![Gazebo](https://img.shields.io/badge/Gazebo-2C2D72?logo=gazebo&logoColor=white)
+![ArduPilot](https://img.shields.io/badge/ArduPilot-EE7C00?logo=arduino&logoColor=white)
+![PX4](https://img.shields.io/badge/PX4-00599C?logo=drone&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+
+### Programming & AI
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLO-AI-blue)
+
+### Embedded & Hardware
+
+![NVIDIA Jetson](https://img.shields.io/badge/NVIDIA%20Jetson-76B900?logo=nvidia&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?logo=arduino&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?logo=raspberrypi&logoColor=white)
+
+---
+
+# Featured Projects
+
+## Autonomous Search & Rescue UAV System
+
+Mission-oriented UAV architecture for autonomous search and rescue operations.
+
+### Key Features
+
+- Fixed-wing UAV for autonomous area scanning
+- GPS target handoff to multirotor platform
+- Spiral search algorithms
+- YOLO-based human detection
+- Autonomous payload deployment
+- Ground-level audio communication support
+
+### Focus Areas
+
+`Mission Autonomy` `Search & Rescue` `UAV Coordination` `Perception`
+
+---
+
+## Autonomous Fighter UAV System
+
+Autonomous fixed-wing combat UAV project developed for TEKNOFEST.
+
+### Key Features
+
+- Telemetry-based target prediction
+- A* path planning algorithms
+- Threat assessment & escape logic
+- YOLO-based visual target tracking
+- Autonomous interception behaviors
+- Restricted-zone-aware navigation
+
+### Focus Areas
+
+`Mission Logic` `Navigation` `Target Tracking` `Autonomous Decision Systems`
+
+---
+
+## Autonomous Mobile Robot – Erasmus+ Robotics Internship
+
+ROS-based autonomous mobile robot project developed during an international robotics internship in Portugal.
+
+### Technologies
+
+- ROS Navigation Stack
+- SLAM
+- LiDAR-based mapping
+- move_base navigation
+- PID motor control
+
+### Achievement
+
+🏆 1st Place – Final Competition
+
+---
+
+## Competitive UAV Development – TEKNOFEST
+
+Worked on autonomous UAV systems under real operational and competition constraints.
+
+### Focus Areas
+
+- Mission autonomy
+- Autonomous engagement logic
+- Flight testing
+- Real-time operational decision systems
+- UAV safety & reliability
+- Simulation-driven testing
+
+---
+
+## Engineering Philosophy
+
+I am particularly interested in autonomous systems that operate reliably in real-world environments under uncertainty, degraded communication, and dynamic mission conditions.
+
+My goal is to contribute to the development of mission-oriented autonomous platforms for defense applications.
+
+---
+
+## GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=zeynelerenkinali&show_icons=true&theme=tokyonight" height="170"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zeynelerenkinali&layout=compact&theme=tokyonight" height="170"/>
+
+</div>
+
+---
+
+<div align="center">
+
+> “Autonomy is not a feature — it is a system-level responsibility.”
+
+</div>
