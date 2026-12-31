@@ -1,177 +1,81 @@
-<div align="center">
-
 # Zeynel Eren Kınalı
 
-### Autonomous Systems • UAV Software
+**Computer Engineering Student | Autonomous Systems & UAV Software**
 
-Computer Engineering Student focused on mission-oriented autonomous systems and UAV software.
+Developing autonomous aerial systems with a focus on mission planning,
+navigation, perception, control and simulation-driven engineering.
 
-</div>
+## Engineering Focus
 
----
+- Autonomous UAV systems and mission architectures
+- Robotics, navigation and path planning
+- Reinforcement learning and computer vision
+- Flight control and system integration
+- Embedded AI and edge computing
+- Simulation, SITL and real-world flight testing
 
-## About Me
+## Featured Projects
 
-I develop mission-oriented autonomous systems with a focus on UAV autonomy, robotics, perception, and simulation-driven development.
+### Autonomous Search & Rescue UAV
 
-My current work includes:
+A coordinated fixed-wing and multirotor UAV system for autonomous
+search and rescue operations.
 
-- Autonomous UAV mission systems
-- ROS2-based robotics architectures
-- AI-powered perception pipelines
-- Navigation and mission planning
-- Multi-agent UAV concepts
-- Simulation environments for autonomous operations
+- Autonomous area scanning and spiral search
+- YOLO-based human detection
+- Geographic target handoff between UAVs
+- Autonomous payload delivery
 
-I actively develop and test systems both in simulation environments (ROS2, Gazebo, SITL) and on real hardware platforms.
+### Autonomous Fixed-Wing UAV — TEKNOFEST
 
----
+An autonomous UAV system developed for competitive flight missions.
 
-## Current Interests
+- A* path planning and restricted-zone-aware navigation
+- Telemetry-based target prediction
+- Computer vision and visual tracking
+- Autonomous mission management
 
-- Mission Autonomy
-- UAV Navigation & Guidance
-- AI-Based Perception Systems
-- Multi-Agent Autonomous Systems
-- Defense Robotics
-- Autonomous Search & Rescue Systems
-- Simulation-Driven Robotics Development
+### Autonomous Mobile Robot — Erasmus+
 
----
+Developed during an international robotics internship in Portugal.
 
-## Core Expertise
+- ROS navigation and SLAM
+- LiDAR-based mapping
+- Autonomous navigation and PID motor control
 
-- Autonomous UAV Systems
-- Path Planning & Navigation
-- AI-Based Perception
-- Sensor Fusion
-- Low-Level Control Systems
-- Embedded AI & Edge Computing
-- Mission-Level Autonomy
-- Simulation & System Integration
+🏆 **1st Place — Final Robotics Competition**
 
----
+## Technologies
 
-## Tech Stack
+**Robotics & Simulation**
 
-### Robotics & Autonomy
-
-![ROS2](https://img.shields.io/badge/ROS2-22314E?logo=ros&logoColor=white)
-![Gazebo](https://img.shields.io/badge/Gazebo-2C2D72?logo=gazebo&logoColor=white)
-![ArduPilot](https://img.shields.io/badge/ArduPilot-EE7C00?logo=arduino&logoColor=white)
-![PX4](https://img.shields.io/badge/PX4-00599C?logo=drone&logoColor=white)
+![ROS 2](https://img.shields.io/badge/ROS_2-22314E?logo=ros&logoColor=white)
+![Gazebo](https://img.shields.io/badge/Gazebo-2C2D72)
+![ArduPilot](https://img.shields.io/badge/ArduPilot-EE7C00)
+![PX4](https://img.shields.io/badge/PX4-00599C)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 
-### Programming & AI
+**Programming & AI**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white)
-![YOLO](https://img.shields.io/badge/YOLO-AI-blue)
+![YOLO](https://img.shields.io/badge/YOLO-111F68)
 
-### Embedded & Hardware
+**Embedded Systems**
 
-![NVIDIA Jetson](https://img.shields.io/badge/NVIDIA%20Jetson-76B900?logo=nvidia&logoColor=white)
+![NVIDIA Jetson](https://img.shields.io/badge/NVIDIA_Jetson-76B900?logo=nvidia&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?logo=arduino&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?logo=raspberrypi&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?logo=raspberrypi&logoColor=white)
 
----
+## Research Interests
 
-# Featured Projects
+Autonomous flight, reinforcement learning, multi-UAV coordination,
+robust decision-making and reliable operation under uncertain conditions.
 
-## Autonomous Search & Rescue UAV System
-
-Mission-oriented UAV architecture for autonomous search and rescue operations.
-
-### Key Features
-
-- Fixed-wing UAV for autonomous area scanning
-- GPS target handoff to multirotor platform
-- Spiral search algorithms
-- YOLO-based human detection
-- Autonomous payload deployment
-- Ground-level audio communication support
-
-### Focus Areas
-
-`Mission Autonomy` `Search & Rescue` `UAV Coordination` `Perception`
-
----
-
-## Autonomous Fighter UAV System
-
-Autonomous fixed-wing combat UAV project developed for TEKNOFEST.
-
-### Key Features
-
-- Telemetry-based target prediction
-- A* path planning algorithms
-- Threat assessment & escape logic
-- YOLO-based visual target tracking
-- Autonomous interception behaviors
-- Restricted-zone-aware navigation
-
-### Focus Areas
-
-`Mission Logic` `Navigation` `Target Tracking` `Autonomous Decision Systems`
-
----
-
-## Autonomous Mobile Robot – Erasmus+ Robotics Internship
-
-ROS-based autonomous mobile robot project developed during an international robotics internship in Portugal.
-
-### Technologies
-
-- ROS Navigation Stack
-- SLAM
-- LiDAR-based mapping
-- move_base navigation
-- PID motor control
-
-### Achievement
-
-🏆 1st Place – Final Competition
-
----
-
-## Competitive UAV Development – TEKNOFEST
-
-Worked on autonomous UAV systems under real operational and competition constraints.
-
-### Focus Areas
-
-- Mission autonomy
-- Autonomous engagement logic
-- Flight testing
-- Real-time operational decision systems
-- UAV safety & reliability
-- Simulation-driven testing
-
----
-
-## Engineering Philosophy
-
-I am particularly interested in autonomous systems that operate reliably in real-world environments under uncertainty, degraded communication, and dynamic mission conditions.
-
-My goal is to contribute to the development of mission-oriented autonomous platforms for defense applications.
-
----
-
-## GitHub Stats
+## GitHub Activity
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=zeynelerenkinali&show_icons=true&theme=tokyonight" height="170"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zeynelerenkinali&layout=compact&theme=tokyonight" height="170"/>
-
-</div>
-
----
-
-<div align="center">
-
-> “Autonomy is not a feature — it is a system-level responsibility.”
-
+  <img src="https://github-readme-stats.vercel.app/api?username=zeynelerenkinali&show_icons=true&theme=tokyonight" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zeynelerenkinali&layout=compact&theme=tokyonight" height="165"/>
 </div>
